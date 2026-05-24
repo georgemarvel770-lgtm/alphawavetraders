@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Joke Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎭 Random Joke Generator</h1>
+            <p>Get a laugh with random jokes from the web!</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <label for="category">Select Category:</label>
+                <select id="category">
+                    <option value="any">Any</option>
+                    <option value="general">General</option>
+                    <option value="programming">Programming</option>
+                    <option value="knock-knock">Knock-Knock</option>
+                    <option value="dark">Dark</option>
+                </select>
+            </div>
+
+            <div class="joke-container">
+                <div id="joke" class="joke-text">
+                    Click the button below to get started!
+                </div>
+            </div>
+
+            <div class="button-container">
+                <button id="getJokeBtn" class="btn">Get New Joke</button>
+                <button id="shareBtn" class="btn btn-secondary">Share Joke</button>
+            </div>
+
+            <div id="loading" class="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Loading joke...</p>
+            </div>
+
+            <div id="error" class="error" style="display: none;"></div>
+        </main>
+
+        <footer>
+            <p>Powered by <a href="https://jokeapi.dev/" target="_blank">JokeAPI</a></p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
